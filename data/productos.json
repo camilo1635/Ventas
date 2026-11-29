@@ -112,10 +112,33 @@
     "estado": "agotado"
   },
   {
+    "id": "Power Bank con Panel Solar 30000 mAh",
+    "nombre": "Power Bank con Panel Solar 30000 mAh – Nuevo",
+    "descripcion": "Power Bank con Panel Solar 30000 mAh – Nuevo. Power Bank con panel solar para cargar tus dispositivos en cualquier lugar.",
+    "precio": 150000,
+    "imagenes": ["img/power22.jpg", "img/power23.jpg", "img/power24.jpg","img/power25.jpg"],
+    "video": "",
+    "ubicacion": { "texto": "Pitalito, Huila" },
+    "especificaciones": [
+      "🆕 Estado: Nueva",
+      "🔋 Capacidad: 30.000 mAh",
+      "🔋 Duracion: 6 cargas completas",
+      "📱 Indicador de carga por rangos",
+      "📥 Salida tipo A",
+      "📥 Salida micro USB",
+      "📤 Salida tipo C",
+      "📥 Salida tipo Lightning (iPhone)",
+      "✨ Linterna integrada",
+      "🔌 Entrada USB (2)",
+      "🔌 Entrada tipo C y micro USB"
+    ],
+    "estado": "disponible"
+  },
+  {
     "id": "Proyector de luz nocturna Galaxy",
     "nombre": "🌌 Proyector de Luz Nocturna Galaxy",
     "descripcion": "Crea un ambiente mágico y relajante en cualquier espacio.",
-    "precio": 70000,
+    "precio": 60000,
     "imagenes": ["img/proyector1.png", "img/proyector2.png", "img/proyector3.png"],
     "video": "",
     "ubicacion": { "texto": "Pitalito, Huila" },
@@ -150,6 +173,24 @@
     ],
     "estado": "disponible"
   },  
+  {
+    "id": "Power Bank Metalica 10000 mAh",
+    "nombre": "Power Bank Metalica 10.000 mAh 22.5W – Nuevo",
+    "descripcion": "Power Bank Metalica 10.000 mAh 22.5W – Nuevo.",
+    "precio": 90000,
+    "imagenes": ["img/power26.jpg", "img/power27.jpg", "img/power28.jpg"],
+    "video": "",
+    "ubicacion": { "texto": "Pitalito, Huila" },
+    "especificaciones": [
+      "🆕 Estado: Nueva",
+      "🔋 Capacidad: 10.000 mAh",
+      "🔋 Duracion: 2 cargas completas",
+      "📱 Indicador de carga LED",
+      "🔌 Entrada USB (2)",
+      "🔌 Entrada tipo C y micro USB"
+    ],
+    "estado": "disponible"
+  },
   {
     "id": "Transmisor FM",
     "nombre": "🚗 Transmisor FM Bluetooth para Carro – Nuevo",
@@ -247,7 +288,7 @@
     "id": "Set reloj inteligente con audífonos 2",
     "nombre": "⌚ Set Reloj Inteligente con Audífonos y 7 Correas",
     "descripcion": "Set de reloj inteligente con audífonos inalámbricos y 7 correas diferentes.",
-    "precio": 140000,
+    "precio": 120000,
     "imagenes": ["img/combo1.jpeg", "img/combo2.jpeg", "img/combo3.jpeg"],
     "video": "",
     "ubicacion": { "texto": "Pitalito, Huila" },
@@ -530,6 +571,25 @@
       "🔌 Conexión: tipo C a tipo C",
       "🚀 Carga rápida",
       "📱 Compatible con celulares, tablets y otros dispositivos USB-C"
+    ],
+    "estado": "disponible"
+  },
+  {
+    "id": "Audifonos de conduccion osea",
+    "nombre": "Audífonos de Conducción Ósea – Nuevos",
+    "descripcion": "Audífonos de Conducción Ósea – Nuevos.",
+    "precio": 70000,
+    "imagenes": ["img/audifonos15.jpg","img/audifonos16.jpg","img/audifonos17.jpg"],
+    "video": "",
+    "ubicacion": { "texto": "Pitalito, Huila" },
+    "especificaciones": [
+      "🆕 Estado: Nuevo",
+      "⚡ Bateria extraíble",
+      "🔌 Cargador incluido",
+      "🔊 Sonido de alta calidad",
+      "📶 Conexión Bluetooth",
+      "🎤 Micrófono incorporado para llamadas",
+      "🎵 Control de música y llamadas desde los auriculares"
     ],
     "estado": "disponible"
   }
