@@ -192,24 +192,6 @@
     "estado": "disponible"
   },
   {
-    "id": "Transmisor FM",
-    "nombre": "🚗 Transmisor FM Bluetooth para Carro – Nuevo",
-    "descripcion": "Convierte el sistema de sonido de tu carro en un equipo con Bluetooth, ideal para reproducir música y atender llamadas en vehículos que no tienen conexión Bluetooth.",
-    "precio": 30000,
-    "imagenes": ["img/mp3-1.jpg", "img/mp3-2.jpg", "img/mp3-3.jpg", "img/mp3-4.jpg"],
-    "video": "",
-    "ubicacion": { "texto": "Pitalito, Huila" },
-    "especificaciones": [
-      "📲 Conexión Bluetooth",
-      "📻 Transmisión por radio FM al equipo del carro",
-      "🔌 Puerto USB para carga",
-      "🎵 Puerto USB para reproducción de música",
-      "🎙️ Micrófono incorporado para llamadas",
-      "⚙️ Fácil de instalar y usar"
-    ],
-    "estado": "disponible"
-  },
-  {
     "id": "Cargador tipo C Nuevo",
     "nombre": "🔌 Cargador Tipo C (35W)– Nuevo",
     "descripcion": "Cargador tipo C Nuevo",
@@ -272,24 +254,6 @@
     "descripcion": "Set de reloj inteligente con audífonos inalámbricos y 7 correas diferentes.",
     "precio": 100000,
     "imagenes": ["img/combo1.jpg", "img/combo2.jpg", "img/combo3.jpg"],
-    "video": "",
-    "ubicacion": { "texto": "Pitalito, Huila" },
-    "especificaciones": [
-      "🎧 Audífonos inalámbricos Bluetooth con estuche de carga",
-      "🏃 Smartwatch con funciones deportivas",
-      "❤️ Monitoreo de salud",
-      "📱 Pantalla táctil de alta definición",
-      "🔔 Notificaciones inteligentes de llamadas y mensajes",
-      "🎨 7 correas intercambiables para personalización total"
-    ],
-    "estado": "disponible"
-  },
-  {
-    "id": "Set reloj inteligente con audífonos 2",
-    "nombre": "⌚ Set Reloj Inteligente con Audífonos y 7 Correas",
-    "descripcion": "Set de reloj inteligente con audífonos inalámbricos y 7 correas diferentes.",
-    "precio": 120000,
-    "imagenes": ["img/combo1.jpeg", "img/combo2.jpeg", "img/combo3.jpeg"],
     "video": "",
     "ubicacion": { "texto": "Pitalito, Huila" },
     "especificaciones": [
@@ -501,24 +465,6 @@
       "📥 Entrada memoria micro SD",
       "🌈 Luces RGB",
       "🌈 Colores disponibles: Rojo"
-    ],
-    "estado": "disponible"
-  },
-  {
-    "id": "Tripode",
-    "nombre": "Tripode para Celular – Nuevo",
-    "descripcion": "Tripode para Celular – Nuevo.",
-    "precio": 30000,
-    "imagenes": ["img/tripode2.jpg","img/tripode1.jpg","img/tripode3.jpg","img/tripode4.jpg"],
-    "video": "",
-    "ubicacion": { "texto": "Pitalito, Huila" },
-    "especificaciones": [
-      "🆕 Estado: Nuevo",
-      "🔄 Incluye pegante para celular",
-      "📱 Compatible con la mayoría de los teléfonos inteligentes",
-      "🎥 Ideal para grabación de videos, videollamadas y fotografía",
-      "💡 Ligero y portátil, fácil de transportar",
-      "🛠️ Material resistente y duradero"
     ],
     "estado": "disponible"
   },
