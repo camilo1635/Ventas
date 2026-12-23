@@ -319,26 +319,6 @@
       "🎵 Control de música y llamadas desde el auricular"
     ],
     "estado": "disponible"
-  },  
-  {
-    "id": "Parlante Bluetooth RGB",
-    "nombre": "🔊 Parlante Bluetooth RGB – Nuevo",
-    "descripcion": "Parlante compacto con sonido de 5W y luces RGB, ideal para disfrutar música en cualquier lugar.",
-    "precio": 40000,
-    "imagenes": ["img/bafle1.jpg", "img/bafle2.jpg", "img/bafle3.jpg", "img/bafle4.jpg"],
-    "video": "",
-    "ubicacion": { "texto": "Pitalito, Huila" },
-    "especificaciones": [
-      "📶 Conexión Bluetooth",
-      "🌈 Luces RGB",
-      "🔊 Potencia: 5W",
-      "📻 Radio FM",
-      "🔌 Entrada USB, AUX y Micro SD",
-      "🔋 Batería: 4–6 horas de duración",
-      "🎤 Micrófono incorporado",
-      "📦 Incluye caja, cargador y cable auxiliar"
-    ],
-    "estado": "agotado"
   },
   {
     "id": "Cable tipo C (1 metro) siliconado Nuevo",
