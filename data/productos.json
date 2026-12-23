@@ -228,7 +228,7 @@
       "📤 Salida tipo C y iPhone (Lightning)",
       "🔌 Salida USB"
     ],
-    "estado": "disponible"
+    "estado": "agotado"
   },  
   {
     "id": "Cargador tipo Lightning (Iphone) Nuevo",
@@ -491,7 +491,7 @@
     "nombre": "Cargador USB a tipo C 33W – Nuevo",
     "descripcion": "Cargador USB a tipo C 33W – Nuevo.",
     "precio": 20000,
-    "imagenes": ["img/cargador15.jpg","img/cargador16.jpg","img/cargador17.jpg"],
+    "imagenes": ["img/cargador16.jpg","img/cargador15.jpg","img/cargador17.jpg"],
     "video": "",
     "ubicacion": { "texto": "Pitalito, Huila" },
     "especificaciones": [
@@ -508,7 +508,7 @@
     "nombre": "Cargador tipo C a tipo C 50W – Nuevo",
     "descripcion": "Cargador tipo C a tipo C 50W – Nuevo. Cable trenzado de buena calidad",
     "precio": 35000,
-    "imagenes": ["img/cargador18.jpg","img/cargador19.jpg","img/cargador20.jpg"],
+    "imagenes": ["img/cargador19.jpg","img/cargador18.jpg","img/cargador20.jpg"],
     "video": "",
     "ubicacion": { "texto": "Pitalito, Huila" },
     "especificaciones": [
